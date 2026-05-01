@@ -22,7 +22,7 @@ I am a data-driven professional with experience in building scalable data system
 
 ## 📌 Projects
 - 🔹 LLM + Knowledge Graph Search  
-- 🔹 Information Retrieval System (Apache Lucene)  
+- 🔹 Search Result Clustering - Information Retrieval System (Apache Lucene)  
 - 🔹 Data Pipeline Projects (ETL, Cloud)  
 
 ---
